@@ -2,7 +2,9 @@
 
 What happened while wiring the breadboards in April and May 2026, from the build notes and photos.
 
-![Four breadboards from above with logic chips, switches and one display](images/build-april.webp)
+<p align="center">
+  <img src="images/build-april.webp" alt="Four breadboards from above with logic chips, red switches, LEDs and one display" width="80%" />
+</p>
 
 *30 April 2026: switches, arithmetic and logic in place, with the first display.*
 

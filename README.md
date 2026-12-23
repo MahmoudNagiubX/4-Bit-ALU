@@ -28,13 +28,32 @@ You set two 4-bit numbers and an operation on the red switches. The circuit work
 
 <table>
   <tr>
-    <td align="center" valign="top" width="46%">
+    <td align="center" valign="top" width="45%" rowspan="2">
       <img src="docs/images/alu.webp" alt="The whole circuit: five joined breadboards full of coloured wires, chips, LEDs and switches" width="100%" /><br />
       <sub><b>The finished wiring</b></sub>
     </td>
-    <td align="center" valign="top" width="54%">
-      <img src="docs/images/build-may.webp" alt="The boards on a desk with red switches, blue and red LEDs and a 7-segment display" width="100%" /><br />
-      <sub><b>On the desk, May 2026</b></sub>
+    <td align="center" valign="top" width="55%">
+      <img src="docs/images/build-close-up.webp" alt="Close view of the red input switches, resistors and logic chips" width="100%" /><br />
+      <sub><b>Input switches and the first adder</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="55%">
+      <img src="docs/images/build-night.webp" alt="The boards at night beside a multimeter and keyboard, with green, red and blue LEDs" width="100%" /><br />
+      <sub><b>Testing with a multimeter</b></sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="docs/images/build-day-1.webp" alt="Two breadboards with one logic chip, two red switches, one display and a power module" width="100%" /><br />
+      <sub><b>26 April: switches and one display</b></sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="docs/images/build-day-5.webp" alt="The same boards four days later, covered in coloured wires" width="100%" /><br />
+      <sub><b>30 April: the arithmetic and logic added</b></sub>
     </td>
   </tr>
 </table>
@@ -47,7 +66,7 @@ The breadboards changed from the plan as they were wired:
 | :--- | :--- | :--- |
 | **Operations** | Add, subtract, AND, OR, XOR | Add, subtract, AND, OR |
 | **Selector** | Three 74HC157 | Two 74HC153 |
-| **Displays** | Three, one for the operation | Notes describe two for the result; the photos show one |
+| **Displays** | Three, one for the operation | One digit, then a two-digit module |
 | **Power** | 5 V regulator module | HW-131 module from a 9 V adapter |
 
 ## How it works

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MahmoudNagiubX/4-bit-alu/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/MahmoudNagiubX/4-bit-alu/ci.yml?branch=main&style=flat-square&label=checks&logo=githubactions&logoColor=white" alt="Check status" /></a>
+  <a href="https://github.com/MahmoudNagiubX/4-Bit-ALU/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/MahmoudNagiubX/4-Bit-ALU/ci.yml?branch=main&style=flat-square&label=checks&logo=githubactions&logoColor=white" alt="Check status" /></a>
   <img src="https://img.shields.io/badge/chips-74HC%20series-4338CA?style=flat-square" alt="Chips: 74HC series" />
   <img src="https://img.shields.io/badge/model-Verilog-4338CA?style=flat-square" alt="Model: Verilog" />
   <img src="https://img.shields.io/badge/simulated-2%2C048%20of%202%2C048-4338CA?style=flat-square" alt="2,048 of 2,048 cases simulated" />
@@ -93,8 +93,8 @@ Pin-by-pin tables for every chip are in the [wiring plan](docs/wiring.md).
 The Verilog model copies the planned circuit chip by chip. You need [Icarus Verilog](https://steveicarus.github.io/iverilog/).
 
 ```bash
-git clone https://github.com/MahmoudNagiubX/4-bit-alu.git
-cd 4-bit-alu
+git clone https://github.com/MahmoudNagiubX/4-Bit-ALU.git
+cd 4-Bit-ALU
 iverilog -g2012 -o alu_tb rtl/ic74.v rtl/alu.v sim/alu_tb.v
 vvp alu_tb
 ```

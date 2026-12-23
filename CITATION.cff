@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this project, please credit it as below."
+type: software
+title: "4-Bit ALU"
+abstract: "A 4-bit arithmetic logic unit built from 74HC chips on breadboards, with a Verilog simulation that checks every input."
+authors:
+  - family-names: Nagiub
+    given-names: Mahmoud
+    alias: MahmoudNagiubX
+    affiliation: "Egyptian Chinese University"
+repository-code: "https://github.com/MahmoudNagiubX/4-Bit-ALU"
+keywords:
+  - digital-logic
+  - verilog
+  - alu

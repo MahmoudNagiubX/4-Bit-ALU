@@ -72,6 +72,13 @@ The breadboards changed from the plan as they were wired:
 ## How it works
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/animated/calculate-dark.svg" />
+    <img src="docs/animated/calculate-light.svg" alt="Switches set A to 9 and B to 5. The chips work out 14, 4 and 1, and the red displays show each answer." width="100%" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="docs/images/datapath.webp" alt="9 plus 5 moving through the circuit: adder, selector, binary to decimal, then 14 on the displays" width="100%" /><br />
   <sub>The full design working out 9 + 5</sub>
 </p>
